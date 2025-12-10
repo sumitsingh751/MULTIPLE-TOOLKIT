@@ -1,0 +1,2 @@
+# No external libraries required for this educational toolkit.
+# If you later add features (e.g., scapy for real packet work), list them here.

@@ -1,0 +1,64 @@
+{
+  "generated_at": "2025-12-09T12:40:23.082465Z",
+  "module": "pass_audit",
+  "payload": {
+    "source_file": "passwords.txt",
+    "results": [
+      {
+        "password": "password",
+        "length": 8,
+        "has_lower": true,
+        "has_upper": false,
+        "has_digit": false,
+        "has_special": false,
+        "entropy_bits_est": 40,
+        "in_common_passwords": true,
+        "verdict": "very weak"
+      },
+      {
+        "password": "Admin@123",
+        "length": 9,
+        "has_lower": true,
+        "has_upper": true,
+        "has_digit": true,
+        "has_special": true,
+        "entropy_bits_est": 63,
+        "in_common_passwords": false,
+        "verdict": "moderate"
+      },
+      {
+        "password": "HelloWorld!",
+        "length": 11,
+        "has_lower": true,
+        "has_upper": true,
+        "has_digit": false,
+        "has_special": true,
+        "entropy_bits_est": 77,
+        "in_common_passwords": false,
+        "verdict": "moderate"
+      },
+      {
+        "password": "S3cUr3!Pass",
+        "length": 11,
+        "has_lower": true,
+        "has_upper": true,
+        "has_digit": true,
+        "has_special": true,
+        "entropy_bits_est": 77,
+        "in_common_passwords": false,
+        "verdict": "moderate"
+      },
+      {
+        "password": "123456",
+        "length": 6,
+        "has_lower": false,
+        "has_upper": false,
+        "has_digit": true,
+        "has_special": false,
+        "entropy_bits_est": 24,
+        "in_common_passwords": true,
+        "verdict": "very weak"
+      }
+    ]
+  }
+}
